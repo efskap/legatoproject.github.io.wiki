@@ -2,11 +2,11 @@
 
 These topics have info on how to rebuild or customize your Legato target: 
 
-[getstartedTargetIPv6]() 
+[](getstartedTargetIPv6) 
 
-[getstartedRestoreUpgrade](Upgrade or Restore) 
+[Upgrade or Restore](getstartedRestoreUpgrade) 
 
-[yoctoMain]()
+[](yoctoMain)
 
 ---
 

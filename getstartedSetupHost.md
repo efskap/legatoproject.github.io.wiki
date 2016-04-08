@@ -3,9 +3,9 @@
 Legato can be installed and run on a host PC using an ADK or source files from
 the command line:
 
-[getStartedQuick]() &mdash; develop apps quickly.
+[](getStartedQuick) &mdash; develop apps quickly.
 
-[getstartedCLinstallMain](Command-line) &mdash; install the Legato source files and develop using the command-line.
+[Command-line](getstartedCLinstallMain) &mdash; install the Legato source files and develop using the command-line.
 
 ---
 
