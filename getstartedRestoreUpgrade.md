@@ -1,0 +1,17 @@
+#Upgrade or Restore
+
+See <a href="http://www.legato.io/legato-docs/15_10/legatoUpgrade15_10.html">Upgrade Notes</a>
+for specifics on upgrading to the current Legato version.
+
+Update or restore target:
+
+[getStartedQuick]() 
+
+[getstartedLinuxAndroid](Linux Android SDK) 
+
+
+---
+
+Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.
+
+
