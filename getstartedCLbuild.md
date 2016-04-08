@@ -34,6 +34,7 @@ directory for your target (e.g., build/wp85/system.wp85.update).
 
 Ensure you run [getstartedCLbuild_binlegs](getstartedCLbuild_binlegs) "bin/legs" every time you open a new shell.
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

@@ -6,6 +6,7 @@ Legato.
 
 To uninstall the toolchain, delete the toolchain directory ` /opt/swi. `
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

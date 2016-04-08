@@ -3,6 +3,7 @@
 This section contains info to setup the target hardware, and install Legato on the host PC
 including making and deploying your first target app.
 
+
 ---
 
 If you're new to Legato, checkout our
@@ -10,7 +11,9 @@ If you're new to Legato, checkout our
 
 If you want to start developing apps right now, see the [getStartedQuick](getStartedQuick) info.
 
+
 ---
+
 
 
 
@@ -22,9 +25,11 @@ There are two things to do before you can develop a Legato app:
 
 [Setup Dev Host PC](getstartedSetupHost)
 
+
 ---
 
 After you've installed Legato, you can start immediately with our [sampleApps](sampleApps).
+
 
 ---
 
@@ -32,6 +37,7 @@ All Get Started info is also available in a
 <a href= "http://source.sierrawireless.com/Resources/Resources/Legato/GettingStarted.aspx">PDF doc</a>.
 
 And if you must, [Uninstall Legato](getstartedUninstall).
+
 
 ---
 

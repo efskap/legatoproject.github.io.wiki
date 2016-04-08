@@ -7,6 +7,7 @@ Please review the [Requirements](getstartedCLrequirements).
 Downloads and other info available from the Sierra Wireless Source
 <a href="http://source.sierrawireless.com/legato/">Legato</a> page.
 
+
 ---
 
 [Prep Dev Host](getstartedPrepDevHost) 
@@ -23,6 +24,7 @@ Downloads and other info available from the Sierra Wireless Source
 
 See [yoctoMain](yoctoMain) if you're a Yocto whiz, and you want
 to customize or rebuild the target.
+
 
 ---
 

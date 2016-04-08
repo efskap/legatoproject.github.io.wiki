@@ -30,6 +30,7 @@ Legato is comes preloaded on the MangOH dev kit. You can also use the AirPrime â
 
 
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

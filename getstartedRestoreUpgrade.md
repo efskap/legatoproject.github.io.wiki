@@ -10,6 +10,7 @@ Update or restore target:
 [Linux Android SDK](getstartedLinuxAndroid) 
 
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

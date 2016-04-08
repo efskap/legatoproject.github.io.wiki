@@ -7,6 +7,7 @@ the command line:
 
 [Command-line](getstartedCLinstallMain) &mdash; install the Legato source files and develop using the command-line.
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

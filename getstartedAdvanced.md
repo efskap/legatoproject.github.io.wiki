@@ -8,6 +8,7 @@ These topics have info on how to rebuild or customize your Legato target:
 
 [yoctoMain](yoctoMain)
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

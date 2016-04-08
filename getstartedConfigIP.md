@@ -8,6 +8,7 @@ There are a few ways to configure a target IP address:
 [USB](getstartedConfigIPusb) 
 
 [Ethernet](getstartedConfigIPeth)
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

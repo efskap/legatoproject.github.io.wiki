@@ -27,6 +27,7 @@ Then run (you'll be prompted for your GitHub credentials):
     git clone https://github.com/legatoproject/legato-af.git
 
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

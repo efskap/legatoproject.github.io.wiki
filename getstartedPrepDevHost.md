@@ -29,6 +29,7 @@ If you need to change it to use bash, run:
 
 Answer "No" to the question.
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

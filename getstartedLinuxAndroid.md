@@ -20,6 +20,7 @@ SUBSYSTEM=="usb", ATTRS{idVendor}=="1199", MODE="0666"
 SUBSYSTEM=="usb", ATTRS{idVendor}=="18d1", MODE="0666"
 Then reboot your PC.
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.

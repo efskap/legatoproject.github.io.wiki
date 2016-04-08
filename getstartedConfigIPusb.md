@@ -102,6 +102,7 @@ Run ` ifconfig ` again, it should look something like this:
 
 Ping target to host and vice versa to check everything is working.
 
+
 ---
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.
