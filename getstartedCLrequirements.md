@@ -16,7 +16,7 @@ If you’re downloading Legato source and toolchain files, you’ll need a minim
 
 Different options are available for development host PCs depending on needs.
 You can build, install, and work with Legato entirely from a Linux dev host, but target device recovery is
-only possible from Windows at this time. See [](getStartedQuick).
+only possible from Windows at this time. See [getStartedQuick](getStartedQuick).
 
 ##Linux vs Windows tasks
 

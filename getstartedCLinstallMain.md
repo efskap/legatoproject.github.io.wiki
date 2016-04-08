@@ -17,11 +17,11 @@ Downloads and other info available from the Sierra Wireless Source
 
 [Build Legato](getstartedCLbuild) 
 
-[](getstartedTargetSW) 
+[getstartedTargetSW](getstartedTargetSW) 
 
-[](getstartedSampleApps)
+[getstartedSampleApps](getstartedSampleApps)
 
-See [](yoctoMain) if you're a Yocto whiz, and you want
+See [yoctoMain](yoctoMain) if you're a Yocto whiz, and you want
 to customize or rebuild the target.
 
 ---

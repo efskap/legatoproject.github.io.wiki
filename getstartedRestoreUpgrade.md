@@ -5,7 +5,7 @@ for specifics on upgrading to the current Legato version.
 
 Update or restore target:
 
-[](getStartedQuick) 
+[getStartedQuick](getStartedQuick) 
 
 [Linux Android SDK](getstartedLinuxAndroid) 
 
