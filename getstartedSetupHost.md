@@ -1,4 +1,4 @@
-#Setup Dev Host PC
+# Setup Dev Host PC
 
 Legato can be installed and run on a host PC using an ADK or source files from
 the command line:

@@ -1,4 +1,4 @@
-#Advanced
+# Advanced
 
 These topics have info on how to rebuild or customize your Legato target: 
 

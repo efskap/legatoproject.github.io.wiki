@@ -1,4 +1,4 @@
-#Host Directories
+# Host Directories
 
 These are the top level Legato Dev Host directories installed:
 

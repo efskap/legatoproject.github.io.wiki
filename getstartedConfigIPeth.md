@@ -1,4 +1,4 @@
-#Ethernet
+# Ethernet
 
 The WP85 module on a MangOH board can use an Ethernet connection to a local area network to configure
 the IP addresses.

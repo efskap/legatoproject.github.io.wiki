@@ -1,4 +1,4 @@
-#Uninstall Legato
+# Uninstall Legato
 
 
 To uninstall Legato from your dev host, delete the directory where you extracted

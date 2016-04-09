@@ -1,10 +1,10 @@
-#USB
+# USB
 
 The WP85 module on a mangOH board is pre-configured to use the USB cable.
 
 Connect serial, USB, and power cables.
 
-##Target
+## Target
 
 In a terminal, run:
 minicom /dev/ttyUSB0
@@ -40,7 +40,7 @@ Run ` ifconfig. ` It should look something like this:
 
 Note that usb0 has an inet addr value. If it doesn't display an inet value, try rebooting the target and rerun ` ifconfig `
 
-##Host
+## Host
 
 Open a new terminal on the host.
 

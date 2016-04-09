@@ -1,4 +1,4 @@
-#Configure IP Address
+# Configure IP Address
 
 Before you can start working with your target, you need to setup host-target communications
 to use an IP address.

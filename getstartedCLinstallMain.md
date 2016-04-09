@@ -1,4 +1,4 @@
-#Command-line
+# Command-line
 
 You can install Legato source packages and build it from scratch through the command line.
 

@@ -1,4 +1,4 @@
-#Get Started
+# Get Started
 
 This section contains info to setup the target hardware, and install Legato on the host PC
 including making and deploying your first target app.
