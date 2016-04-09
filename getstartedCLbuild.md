@@ -15,7 +15,7 @@ the build directory for your target (e.g., build/localhost/system.localhost.upda
     
 ## bin/legs    
     
-To set up your shell environment to use the Legato command-line tools, run ` bin/legs @a ` every    
+To set up your shell environment to use the Legato command-line tools, run ` bin/legs *every* `    
 time you open a new shell:    
     
 **Run** <c>$ bin/legs</c>    
