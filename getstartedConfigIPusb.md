@@ -7,6 +7,7 @@ Connect serial, USB, and power cables.
 ## Target    
 
 In a terminal, run:    
+
     minicom /dev/ttyUSB0    
 
 Press enter when Minicom starts.    
@@ -16,6 +17,7 @@ Sign on as **root** **user** (no password required).
 Press enter when prompted for a password.    
 
 Run ` ifconfig. ` It should look something like this:    
+
 
     
     root@swi-mdm9x15:~# ifconfig    
@@ -49,12 +51,14 @@ Open a new terminal on the host.
 Run ` bin/legs ` to set the Legato environment.    
 
 Run:    
+
     
 ifconfig usb0 <target ip addr> up    
 
 where the IP address **subnet** matches the target.    
 
 You may have to use ` sudo `    
+
 
     
     local@LocalLinux:~$ sudo ifconfig usb0 192.168.1.20 up    
@@ -63,6 +67,7 @@ You may have to use ` sudo `
 
 
 Run ` ifconfig ` again, it should look something like this:    
+
 
     
     eth0 Link encap:Ethernet HWaddr 28:d2:44:36:bd:f6    

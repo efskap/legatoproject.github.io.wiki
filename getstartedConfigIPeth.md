@@ -7,6 +7,7 @@ Connect the serial, Ethernet, and power cables
 
 In a terminal, run:    
 
+
     minicom /dev/ttyUSB0    
 
 Press enter when Minicom starts.    
@@ -16,6 +17,7 @@ Sign on as **root** **user** (no password required).
 Press enter when prompted for a password.    
 
 Run ` ifconfig ` (or ip addr). It should display something like this:    
+
 
     
     root@swi-mdm9x15:~# ifconfig    

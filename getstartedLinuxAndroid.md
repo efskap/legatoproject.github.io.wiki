@@ -16,7 +16,9 @@ Extract the file and add the directory containing the fastboot command to your p
 
 By default, fastboot on Ubuntu can't communicate with a USB-connected device because of the default permissions. Create udev rules to overcome this.    
 In the file /etc/udev/rules.d/51-android.rules insert the following two lines and save:    
+
     SUBSYSTEM=="usb", ATTRS{idVendor}=="1199", MODE="0666"    
+
     SUBSYSTEM=="usb", ATTRS{idVendor}=="18d1", MODE="0666"    
 Then reboot your PC.    
 

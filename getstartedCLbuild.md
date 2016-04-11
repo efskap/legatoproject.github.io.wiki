@@ -25,6 +25,7 @@ time you open a new shell:
 ## Make for Target    
 
 **Run** ` make ` to build the framework for the target:    
+
     $ make wp85    
 
 Substitute ` wp85 ` for other target names : ` ar7, ar86 ` or ` raspi. `    
