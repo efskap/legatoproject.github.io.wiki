@@ -14,7 +14,8 @@ Copy either the 64-bit or 32-bit [Legato-Toolchain-file] to /opt/swi and then ex
     $ [toolchain.sh file]    
     
     
-> You may need to use ` sudo ` to run ` mkdir. `    
+| You may need to use ` sudo ` to run ` mkdir. ` |    
+|---|
     
 ## Framework    
     
