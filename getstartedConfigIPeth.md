@@ -7,7 +7,7 @@ Connect the serial, Ethernet, and power cables
 
 In a terminal, run:    
 
-minicom /dev/ttyUSB0    
+    minicom /dev/ttyUSB0    
 
 Press enter when Minicom starts.    
 
