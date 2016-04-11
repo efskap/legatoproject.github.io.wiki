@@ -1,14 +1,14 @@
 # Uninstall Legato    
-    
-    
+
+
 To uninstall Legato from your dev host, delete the directory where you extracted    
 Legato.    
-    
+
 To uninstall the toolchain, delete the toolchain directory ` /opt/swi. `    
-    
+
 
 ---    
-    
+
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.    
-    
-    
+
+
