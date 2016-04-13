@@ -1,14 +1,15 @@
-# Configure IP Address    
+# Configure IP Address     
 
-Before you can start working with your target, you need to setup host-target communications    
-to use an IP address.    
+Before you can start working with your target, you need to setup host-target communications     
+to use an IP address.     
 
-There are a few ways to configure a target IP address:    
+There are a few ways to configure a target IP address:     
 
-[USB](getstartedConfigIPusb) <br>    
-getstartedConfigIPeth    
-[Ethernet](getstartedConfigIPeth) <HR>    
+[USB](getstartedConfigIPusb) <br>     
+[Ethernet](getstartedConfigIPeth)    
 
-Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.    
+---     
+
+Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.     
 
 

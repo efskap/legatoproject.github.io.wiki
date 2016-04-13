@@ -1,38 +1,38 @@
-# Requirements    
+# Requirements     
 
-The following are the recommended system requirements for a Linux host PC running from the    
-command-line:    
+The following are the recommended system requirements for a Linux host PC running from the     
+command-line:     
 
-## System    
+## System     
 
-If you’re installing the development environment and application framework on a development host,    
-recommended system requirements for the Ubuntu desktop is at least 768 MB of RAM and 5 GB of disk space.    
+If you’re installing the development environment and application framework on a development host,     
+recommended system requirements for the Ubuntu desktop is at least 768 MB of RAM and 5 GB of disk space.     
 
-Ubuntu version 15.04 is officially supported.    
+Ubuntu version 15.04 is officially supported.     
 
-If you’re downloading Legato source and toolchain files, you’ll need a minimum Internet connection speed of 4 Mpbs.    
+If you’re downloading Legato source and toolchain files, you’ll need a minimum Internet connection speed of 4 Mpbs.     
 
-## Dev Host PC    
+## Dev Host PC     
 
-Different options are available for development host PCs depending on needs.    
-You can build, install, and work with Legato entirely from a Linux dev host, but target device recovery is    
-only possible from Windows at this time. See getStartedQuick    
-getStartedQuick    
-## Linux vs Windows tasks    
+Different options are available for development host PCs depending on needs.     
+You can build, install, and work with Legato entirely from a Linux dev host, but target device recovery is     
+only possible from Windows at this time. See [getStartedQuick](getStartedQuick).    
 
-[getStartedQuick](getStartedQuick). Linux dev host is used to compile system software, flash Linux images, develop and debug applications.    
+## Linux vs Windows tasks     
 
-Windows Host is used to flash Linux images, flash new modem firmware, recover device.    
+Linux dev host is used to compile system software, flash Linux images, develop and debug applications.     
 
-## Target Device    
+Windows Host is used to flash Linux images, flash new modem firmware, recover device.     
 
-Legato is comes preloaded on the MangOH dev kit. You can also use the AirPrime – AR and WP Series dev kit.    
+## Target Device     
 
-    
+Legato is comes preloaded on the MangOH dev kit. You can also use the AirPrime – AR and WP Series dev kit.     
+
+     
 
 
----    
+---     
 
-Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.    
+Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.     
 
 
