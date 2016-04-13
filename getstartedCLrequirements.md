@@ -16,11 +16,11 @@ If you’re downloading Legato source and toolchain files, you’ll need a minim
 
 Different options are available for development host PCs depending on needs.    
 You can build, install, and work with Legato entirely from a Linux dev host, but target device recovery is    
-only possible from Windows at this time. See [getStartedQuick](getStartedQuick).    
-
+only possible from Windows at this time. See getStartedQuick    
+getStartedQuick    
 ## Linux vs Windows tasks    
 
-Linux dev host is used to compile system software, flash Linux images, develop and debug applications.    
+[getStartedQuick](getStartedQuick). Linux dev host is used to compile system software, flash Linux images, develop and debug applications.    
 
 Windows Host is used to flash Linux images, flash new modem firmware, recover device.    
 

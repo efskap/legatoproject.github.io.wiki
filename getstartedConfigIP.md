@@ -5,11 +5,9 @@ to use an IP address.
 
 There are a few ways to configure a target IP address:    
 
-[USB](getstartedConfigIPusb) 
-    
-[Ethernet](getstartedConfigIPeth)    
-
----    
+[USB](getstartedConfigIPusb) <br>    
+getstartedConfigIPeth    
+[Ethernet](getstartedConfigIPeth) <HR>    
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.    
 

@@ -21,25 +21,21 @@ If you want to start developing apps right now, see the [getStartedQuick](getSta
 
 There are two things to do before you can develop a Legato app:    
 
-[getstartedTargetMain](getstartedTargetMain) 
-    
-[Setup Dev Host PC](getstartedSetupHost)    
+[getstartedTargetMain](getstartedTargetMain) <br>    
+getstartedSetupHost    
+getstartedSetupHost    
+[Setup Dev Host PC](getstartedSetupHost) <HR>    
 
-
----    
-
-After you've installed Legato, you can start immediately with our [sampleApps](sampleApps).    
-
-
----    
+After you've installed Legato, you can start immediately with our sampleApps    
+sampleApps    
+[sampleApps](sampleApps). <HR>    
 
 All Get Started info is also available in a    
 <a href= "http://source.sierrawireless.com/Resources/Resources/Legato/GettingStarted.aspx">PDF doc</a>.    
 
-And if you must, [Uninstall Legato](getstartedUninstall).    
-
-
----    
+And if you must, getstartedUninstall    
+getstartedUninstall    
+[Uninstall Legato](getstartedUninstall). <HR>    
 
 Copyright (C) Sierra Wireless Inc. Use of this work is subject to license.    
 
